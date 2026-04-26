@@ -1,0 +1,69 @@
+{
+  "paths": {
+    "dataset": "C:\\Users\\user\\Desktop\\Pain\\Anaconda\\youtube_4k_channels_cleaned.csv",
+    "reviews": "channel_reviews.json",
+    "query_history": "query_history.json"
+  },
+  "default_top_k": 5,
+  "country_aliases": {
+    "usa": "US",
+    "сша": "US",
+    "india": "IN",
+    "индия": "IN",
+    "korea": "KR",
+    "корея": "KR",
+    "japan": "JP",
+    "япония": "JP",
+    "unknown": "Unknown"
+  },
+  "tags": {
+    "music": "music|song|artist|label",
+    "gaming": "gaming|game|stream",
+    "kids": "kids|children|family|cartoon",
+    "sport": "sport|football|wwe|fitness|athlete",
+    "edu": "science|education|learn|engineer|tutorial",
+    "entertainment": "fun|comedy|show|entertainment",
+    "news": "news|journal|report|breaking|politics",
+    "tech": "tech|technology|ai|programming|software|code",
+    "vlog": "vlog|lifestyle|travel|daily|personal",
+    "finance": "finance|business|invest|stock|crypto|market"
+  },
+  "keywords": {
+    "power": ["сильный", "strong", "мощный", "популярный", "топовый"],
+    "speed": ["быстрый", "fast", "скоростной", "вирусный", "трендовый"],
+    "survival": ["живучий", "stable", "стабильный", "долгий", "регулярный"],
+    "smart": ["умный", "smart", "аналитичный", "качественный", "экспертный"],
+    "music": ["музыка", "music", "песни", "клип", "трек"],
+    "gaming": ["игры", "gaming", "game", "гейминг", "стрим", "прохождение"],
+    "kids": ["дети", "kids", "child", "детский", "мультик", "семья"],
+    "sport": ["спорт", "sport", "футбол", "тренировка", "wwe"],
+    "edu": ["наука", "education", "science", "learn", "обучение", "уроки", "туториал"],
+    "entertainment": ["развлечения", "entertainment", "fun", "comedy", "шоу", "юмор"],
+    "news": ["новости", "news", "политика", "репортаж", "обзор дня"],
+    "tech": ["технологии", "tech", "ai", "программирование", "код", "software"],
+    "vlog": ["влог", "vlog", "лайфстайл", "путешествия", "ежедневный"],
+    "finance": ["финансы", "finance", "бизнес", "инвестиции", "акции", "крипта"]
+  },
+  "weights": {
+    "country_match": 45,
+    "tag_match": 40,
+    "name_full": 50,
+    "name_partial": 20,
+    "personalization_step": 2,
+    "personalization_cap": 15,
+    "hybrid_rules": 0.75,
+    "hybrid_tfidf": 0.25,
+    "keyword_max": {
+      "power": 50,
+      "speed": 45,
+      "survival": 45,
+      "smart": 45
+    },
+    "metric_scale": {
+      "power": 2000000,
+      "speed": 5000,
+      "survival": 4000,
+      "smart": 1000
+    }
+  }
+}
